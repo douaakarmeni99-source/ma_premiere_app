@@ -33,3 +33,5 @@ on n'a pas eu besoin de changer le code de la liste.
   Donc au prochain lancement, l'application s'ouvre directement sur l'accueil.
 - Après « Déconnexion » : 'connecte' est supprimé.
   Donc l'application s'ouvre sur la page de connexion.
+
+  test
