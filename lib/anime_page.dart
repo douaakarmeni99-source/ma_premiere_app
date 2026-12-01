@@ -29,7 +29,7 @@ class _AnimePageState extends State<AnimePage> {
             const Text('Épisodes vus', style: TextStyle(color: Colors.grey)),
             const SizedBox(height: 16),
             Text(
-              '$vus / $widget.total',
+              '$vus / ${widget.total}',
               style: Theme.of(context).textTheme.displayMedium,
             ),
             const SizedBox(height: 24),
